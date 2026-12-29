@@ -40,7 +40,9 @@ export async function handler(event) {
 
   const webhookUrl = getWebhookUrl();
   if (!webhookUrl) {
-    return reply(503, { error: "Order service is not configured. Please contact staff." });
+    return reply(503, {
+      error: "This order was not submitted because orders are temporarily unavailable. Do not pay again. If you already paid, contact staff on Discord with your order ID and payment screenshot.",
+    });
   }
 
   if (typeof event.body !== "string") {
