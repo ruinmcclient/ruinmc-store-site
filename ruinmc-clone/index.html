@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta property="og:image" content="https://store.ruinmc.fun/.netlify/og-image/b7a6d3bb830c8474d079eb9fe33c5833.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RuinMC Store: ranks, bundles, gems and crate keys</title>
+<meta name="description" content="Buy ranks, bundles, gems and crate keys for the RuinMC Minecraft server. Pay with PhonePe.">
+<meta name="theme-color" content="#1a1114">
+<link rel="icon" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+20&family=Sora:wght@400;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header class="hero">
+  <nav aria-label="Store">
+    <a href="index.html" data-category="home">Home</a><a href="?category=ranks" data-category="ranks">Ranks</a><a href="?category=bundles" data-category="bundles">Bundles</a><a href="?category=gems" data-category="gems">Gems</a><a href="?category=keys" data-category="keys">Keys</a><a href="?category=rules" data-category="rules">Rules</a><a data-discord>Discord</a>
+  </nav>
+  <div class="hero-in">
+    <img class="logo" src="/img/logo.webp" width="760" height="797" alt="RuinMC">
+    <div class="hero-text">
+      <h1>RuinMC Store</h1>
+      <p>Pick a rank, a bundle, gems or keys. Pay with PhonePe, upload the screenshot, and our staff gives it to you in game.</p>
+      <dl class="address">
+        <div><dt>IP</dt><dd>play.ruinmc.fun</dd><button class="btn stone" data-copy="play.ruinmc.fun" aria-label="Copy IP">Copy</button></div>
+        <div><dt>Port</dt><dd>20054</dd><button class="btn stone" data-copy="20054" aria-label="Copy port">Copy</button></div>
+      </dl>
+    </div>
+  </div>
+</header>
+
+<main class="store-layout">
+  <div class="store-content">
+  <section id="featured">
+    <div class="head"><h2>Popular picks</h2><p>A few favourites to get you started.</p></div>
+    <div class="featured-group">
+      <div class="featured-head"><h3>Ranks</h3><a href="?category=ranks">See all ranks</a></div>
+      <div class="featured-products featured-ranks"></div>
+    </div>
+    <div class="featured-group">
+      <div class="featured-head"><h3>Bundles</h3><a href="?category=bundles">See all bundles</a></div>
+      <div class="featured-products featured-bundles"></div>
+    </div>
+    <div class="featured-group">
+      <div class="featured-head"><h3>Gems</h3><a href="?category=gems">See all gems</a></div>
+      <div class="featured-products featured-gems"></div>
+    </div>
+    <div class="featured-group">
+      <div class="featured-head"><h3>Crate keys</h3><a href="?category=keys">See all keys</a></div>
+      <div class="featured-products featured-keys"></div>
+    </div>
+  </section>
+
+  <section id="ranks">
+    <div class="head"><h2>Ranks</h2><p>Every rank lasts 30 days. Open “Perks &amp; kit” to see its benefits, commands and kit preview.</p></div>
+    <div class="ranks"></div>
+  </section>
+  <section id="bundles">
+    <div class="head"><h2>Bundles</h2><p>A rank, gems and crate keys together, for less than buying them one by one.</p></div>
+    <div class="bundles"></div>
+  </section>
+  <section id="gems">
+    <div class="head"><h2>Gems</h2></div>
+    <div class="shelf gems"></div>
+  </section>
+  <section id="keys">
+    <div class="head"><h2>Crate keys</h2><p>You get 2 keys in each pack.</p></div>
+    <div class="shelf keys"></div>
+  </section>
+
+  <section id="rules">
+    <div class="head"><h2>Rules and guidelines</h2></div>
+    <div class="rules">
+      <div>
+        <h3>Buying</h3>
+        <ol>
+          <li>Write your in-game name exactly as it is in Minecraft.</li>
+          <li>Pay the exact amount shown for your product.</li>
+          <li>Upload the full screenshot. The amount, date and transaction ID must be readable.</li>
+          <li>Send one order for each payment.</li>
+          <li>A fake or edited screenshot gets the order cancelled and can get you banned.</li>
+          <li>Under 18? Ask a parent before you pay.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>On the server</h3>
+        <ol>
+          <li>No hacked clients, x-ray, macros or auto-clickers.</li>
+          <li>No abuse, hate speech or threats in chat.</li>
+          <li>No spam and no advertising other servers.</li>
+          <li>Do not use bugs or duplication. Report them to staff.</li>
+          <li>No scamming, and no selling of accounts, ranks or items for real money.</li>
+          <li>A paid rank does not protect you from a ban.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>After you order</h3>
+        <ol>
+          <li>Staff checks your payment screenshot.</li>
+          <li>Your rank, gems or keys are added to your in-game name.</li>
+          <li>Keep your order ID until you receive everything.</li>
+          <li>Still waiting, or wrote the wrong name? Open Discord and send your order ID.</li>
+        </ol>
+        <a class="btn red" data-discord>Get help on Discord</a>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <aside class="store-sidebar" aria-label="Store and server information">
+    <section class="sidebar-card server-card" aria-labelledby="server-title">
+      <h2 id="server-title">Server status</h2>
+      <p class="server-address">play.ruinmc.fun</p>
+      <p class="server-state"><span class="status-dot" id="server-dot" aria-hidden="true"></span><span id="server-status" aria-live="polite">Checking status…</span></p>
+      <p id="server-players" aria-live="polite">Checking players…</p>
+      <p class="small">Port 20054 · Java</p>
+    </section>
+    <section class="sidebar-card recent-card" aria-labelledby="recent-title">
+      <h2 id="recent-title">Recent purchases</h2>
+      <p id="recent-orders-state" class="small">Recent purchase feed needs a shared database connection.</p>
+      <ol id="recent-orders" aria-live="polite"></ol>
+    </section>
+  </aside>
+</main>
+
+<footer>
+  <img src="/img/howto.webp" width="1500" height="705" loading="lazy" alt="How to play RuinMC">
+  <div>
+    <h2>Come and play</h2>
+    <p>Open Minecraft, add a server, and enter <strong>play.ruinmc.fun</strong> with port <strong>20054</strong>.</p>
+    <p class="small">RuinMC is not affiliated with Mojang or Microsoft.</p>
+  </div>
+</footer>
+
+<dialog id="rank-details" class="rank-details-dialog" aria-labelledby="rank-details-title">
+  <div class="rank-details-top">
+    <div>
+      <p class="small">Rank perks and kit</p>
+      <h2 id="rank-details-title"></h2>
+      <p id="rank-details-price" class="rank-details-price"></p>
+    </div>
+    <button type="button" class="close" data-close-rank aria-label="Close rank details">
+      <svg viewBox="0 0 10 10" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 1h2v1h1v1h2V2h1V1h2v2H8v1H7v2h1v1h1v2H7V8H6V7H4v1H3v1H1V7h1V6h1V4H2V3H1z"/></svg>
+    </button>
+  </div>
+  <div class="rank-details-grid">
+    <section>
+      <h3>Rank perks</h3>
+      <ul id="rank-perks" class="rank-benefits"></ul>
+      <h3 class="rank-commands-title">Commands</h3>
+      <ul id="rank-commands" class="rank-benefits rank-commands"></ul>
+    </section>
+    <figure class="kit-preview">
+      <figcaption>Kit preview</figcaption>
+      <img id="rank-kit-preview" alt="">
+      <p class="small">Create a ticket on Discord to purchase ranks.</p>
+    </figure>
+  </div>
+  <div class="rank-detail-actions">
+    <a class="btn stone" data-discord>Create a ticket on Discord</a>
+    <button type="button" class="btn red" id="rank-buy">Continue to payment</button>
+  </div>
+</dialog>
+
+<dialog id="checkout" aria-labelledby="item-name">
+  <div class="item">
+    <img id="item-img" alt="">
+    <div><strong id="item-name"></strong><span id="item-price"></span></div>
+    <button type="button" class="close" aria-label="Close">
+      <svg viewBox="0 0 10 10" width="18" height="18" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 1h2v1h1v1h2V2h1V1h2v2H8v1H7v2h1v1h1v2H7V8H6V7H4v1H3v1H1V7h1V6h1V4H2V3H1z"/></svg>
+    </button>
+  </div>
+  <ol class="steps" aria-label="Checkout steps"><li>Name</li><li>Pay</li><li>Confirm</li></ol>
+
+  <form data-step="0" novalidate>
+    <label for="name">Your in-game name</label>
+    <input id="name" name="name" maxlength="21" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="name-err name-tip">
+    <p class="tip" id="name-tip">Same spelling as in Minecraft. We give the product to this name.</p>
+    <p class="err" id="name-err" role="alert"></p>
+    <fieldset aria-describedby="edition-err">
+      <legend>Minecraft edition</legend>
+      <label><input type="radio" name="edition" value="Java"><span>Java</span></label>
+      <label><input type="radio" name="edition" value="Bedrock"><span>Bedrock</span></label>
+    </fieldset>
+    <p class="err" id="edition-err" role="alert"></p>
+    <label for="discord">Discord username <small>(optional)</small></label>
+    <input id="discord" name="discord" maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="discord-err discord-tip">
+    <p class="tip" id="discord-tip">Staff can message you here if there is a problem with your order.</p>
+    <p class="err" id="discord-err" role="alert"></p>
+    <label class="public-optin"><input id="public-feed" type="checkbox"><span>Show my in-game name and purchased item in the public recent-purchases list.</span></label>
+    <p class="tip">Optional. Your Discord username and payment screenshot are never shown there.</p>
+    <button class="btn red wide">Continue to payment</button>
+  </form>
+
+  <form data-step="1" novalidate>
+    <p class="pay">Pay <b id="pay-amount"></b> with PhonePe</p>
+    <img class="qr" src="/img/phonepe-qr.png" width="860" height="860" alt="PhonePe payment QR code for Dipanshu Raj">
+    <p class="payee">Name shown in PhonePe: <b>DIPANSHU RAJ</b></p>
+    <p class="tip">On your phone? <a href="/img/phonepe-qr.png" download="ruinmc-phonepe-qr.png">Save the QR</a>, open the scanner in PhonePe, and choose it from your gallery.</p>
+    <span class="label">Upload your payment screenshot</span>
+    <label class="drop" for="shot"><img id="shot-img" alt="Your payment screenshot" hidden><span id="shot-text">Choose screenshot</span></label>
+    <input id="shot" type="file" accept="image/*" class="sr" aria-label="Upload your payment screenshot" aria-describedby="shot-err">
+    <p class="err" id="shot-err" role="alert"></p>
+    <div class="row"><button type="button" class="btn stone" data-back>Back</button><button class="btn red">Next</button></div>
+  </form>
+
+  <form data-step="2" novalidate>
+    <dl class="review">
+      <div><dt>In-game name</dt><dd id="r-name"></dd></div>
+      <div><dt>Edition</dt><dd id="r-edition"></dd></div>
+      <div><dt>Discord</dt><dd id="r-discord"></dd></div>
+      <div><dt>Product</dt><dd id="r-item"></dd></div>
+      <div><dt>Amount paid</dt><dd id="r-price"></dd></div>
+    </dl>
+    <img id="r-shot" alt="Your payment screenshot">
+    <p class="err" id="send-err" role="alert"></p>
+    <div class="row"><button type="button" class="btn stone" data-back>Back</button><button class="btn red" id="send">Confirm order</button></div>
+    <p class="tip">Need help? <a data-discord>Join our Discord</a>. By ordering you accept the <a href="#rules" data-close>rules</a>.</p>
+  </form>
+
+  <div data-step="3" class="done" tabindex="-1">
+    <h2>Order confirmed</h2>
+    <p class="tip" id="done-feed-status" hidden></p>
+    <p>Please wait some time to receive your products. Staff checks your payment first, then gives <b id="d-item"></b> to <b id="d-name"></b>.</p>
+    <p class="oid">Order ID <b id="d-id"></b></p>
+    <a class="btn red wide" data-discord>Need help? Join Discord</a>
+    <button type="button" class="btn stone wide" data-close>Back to store</button>
+  </div>
+</dialog>
+</body>
+</html>
