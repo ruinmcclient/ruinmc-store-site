@@ -8,7 +8,7 @@ for (const a of $$("[data-discord]")) Object.assign(a, { href: DISCORD, target: 
 
 const categories = {
   home: { section: "featured", title: "RuinMC Store", description: "A few popular picks from the RuinMC Store." },
-  ranks: { section: "ranks", title: "Ranks", description: "Choose a rank and pay securely with PhonePe." },
+  ranks: { section: "ranks", title: "Ranks", description: "Choose a rank and pay using any UPI app." },
   bundles: { section: "bundles", title: "Bundles", description: "Pick a bundle of ranks, gems and crate keys." },
   gems: { section: "gems", title: "Gems", description: "Choose a gems pack for your in-game account." },
   keys: { section: "keys", title: "Crate keys", description: "Choose a crate key pack. Each pack includes 2 keys." },
